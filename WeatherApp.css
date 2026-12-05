@@ -1,0 +1,85 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0px;
+    height: 100vh;
+    background: linear-gradient(to bottom, rgb(121, 138, 249), rgb(245, 246, 245));
+}
+.weatherForm{
+    margin: 10px;
+}
+.cityInput{
+    padding: 10px;
+    font-size: 2rem;
+    border-radius: 10px;
+    border: 1px solid hsla(0, 0%, 13%, 0.242);
+}
+button[type="submit"]{
+    padding: 15px 15px;
+    font-size: 1.5rem;
+    border-radius: 10px;
+    border: none;
+    background-color: hsl(283, 100%, 50%);
+    font-weight: bold;
+    cursor: pointer;
+    margin: 15px;
+    color: hsl(0, 0%, 100%);
+}
+button[type="submit"]:hover{
+    background-color: hsl(292, 93%, 51%);
+}
+button[type="submit"]:active{
+    background-color: hsl(288, 99%, 27%);
+}
+.card{
+    border: none;
+    border-radius: 20px;
+    padding: 10px;
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.72);
+    font-family: Arial, Helvetica, sans-serif;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.155);
+}
+.cityDisplay{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 55px;
+    color:white;
+    font-weight: bold;
+}
+.tempDisplay{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 65px;
+    font-weight: bold;
+    margin: 2px;
+    color:white;
+    
+}
+.humidityDisplay{
+    font-weight: bold;
+    font-size: 30px;
+    color:rgba(0, 0, 0, 0.742);
+
+}
+.descDisplay{
+    font-style: italic;
+    font-weight: bold;
+    font-size: 30px;
+    margin: 0px;
+    color: hsl(124, 49%, 22%);
+}
+.weatherEmoji{
+    font-size: 120px;
+    margin: 0px;
+}
+.errorDisplay{
+    font-size: 30px;
+    font-weight: bold;
+    color:white;
+    text-align: center;
+}
